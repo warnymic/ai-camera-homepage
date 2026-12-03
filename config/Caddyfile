@@ -1,0 +1,5 @@
+roadperception.duckdns.org {
+    root * /srv
+    encode zstd gzip
+    file_server
+}
